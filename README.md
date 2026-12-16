@@ -122,6 +122,14 @@ PostgreSQL
 
 This service is designed to separate candidate history management from API Gateway. It is responsible for retrieving, updating, and deleting candidate search history, including associated CV data, through the defined API Endpoints.
 
+## ER Diagram CareerHub
+<img width="823" height="669" alt="image" src="https://github.com/user-attachments/assets/6156d493-d9e2-4cd0-9ebb-2572e7907c17" />
+
+
+
 # Next Version
 
 <img width="1277" height="535" alt="image" src="https://github.com/user-attachments/assets/2af55836-1e91-4c30-943f-3994d63d4e24" />
+
+
+
