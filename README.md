@@ -127,6 +127,28 @@ This service is designed to separate candidate history management from API Gatew
 
 
 
+# Link Git
+
+### CareerHub
+[CareerHub](https://github.com/Lapat112/CareerHub)
+
+### WarehouseManager
+[WarehouseManager](https://github.com/Lapat112/WarehouseManager)
+
+### Load-balancer
+[Load-balancer](https://github.com/Lapat112/Load-balancer)
+
+### API-Gateway
+[API-Gateway](https://github.com/Lapat112/API-Gateway)
+
+### ShowData
+[ShowData](https://github.com/Lapat112/ShowData)
+
+### Upload
+[Upload](https://github.com/Lapat112/Upload)
+
+
+
 # Next Version
 
 <img width="1277" height="535" alt="image" src="https://github.com/user-attachments/assets/2af55836-1e91-4c30-943f-3994d63d4e24" />
